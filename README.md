@@ -2,7 +2,7 @@
 
 # awa122-1
 
-**Independent Developer · Software Engineering **
+**Independent Developer · Software Engineering**
 
 *Building things, learning technologies, and exploring possibilities.*
 
