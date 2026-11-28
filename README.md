@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.jpg" width="80%">
+  <img src="assets/banner.jpg" width="50%">
 </div>
 
 # awa122-1
