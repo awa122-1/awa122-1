@@ -40,7 +40,6 @@ Independent developer interested in software engineering, game development, and 
 | Project | Description |
 | :--- | :--- |
 | PulseEcho | Rhythm game combining 4K and osu!-inspired gameplay |
-| Personal Website | Personal website and web development |
 
 ## Interests
 
